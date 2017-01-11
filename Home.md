@@ -1,4 +1,4 @@
-# autoGarden
+![](http://imgur.com/tcgVAOs)# autoGarden
 
 ## The Program
 This program is used as a timer mechanism for a and hydroponic/aeroponic system controlling lighting and irrigation.
