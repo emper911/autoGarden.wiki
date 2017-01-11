@@ -16,16 +16,17 @@ The water pump is ON for 1 minute every five minutes.
   as well as send information on humidity and temperature.
 
 ##Hardware System
-
+![](http://imgur.com/4U7tMqg)
 
 ##The Physical System
 The electrical system is adaptable to many different situations and types of hydroponic/aeroponic systems.
 For my garden I decided to have two separate containers, one acting as a water reservoir and the other to hold the plants.
-![](https://goo.gl/photos/b1Wcvxxpotb9dmDE7)
+![](http://imgur.com/zbZpQvW)
 
 I used a crude irrigation system.
-![](https://goo.gl/photos/TLU2CUjQExdwyo4N7)
-![](https://photos.google.com/photo/AF1QipMigOyWWislw0tWKQ-jg0-IY17zrci20rULkn1c)
+![](http://imgur.com/JfTiCEV)
+![](http://imgur.com/Ea1yjX9)
+![](http://imgur.com/tcgVAOs)
  
 
 
