@@ -21,3 +21,4 @@ The water pump is set on for 1 minute every five minutes.
 The electrical system is adaptable to many different situations and types of hydroponic/aeroponic systems.
 For my garden I decided to separate the water from the actual plants. 
 
+##Hardware System
