@@ -16,7 +16,7 @@ The water pump is ON for 1 minute every five minutes.
   as well as send information on humidity and temperature.
 
 ##Hardware System
-![](http://imgur.com/4U7tMqg)
+![](http://github.com/emper911/autoGarden/TheCircuit.png)
 
 ##The Physical System
 The electrical system is adaptable to many different situations and types of hydroponic/aeroponic systems.
