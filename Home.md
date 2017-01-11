@@ -2,23 +2,30 @@
 
 ## The Program
 This program is used as a timer mechanism for a and hydroponic/aeroponic system controlling lighting and irrigation.
-The raspberry pi is used to turn on/off lighting and a water pump. 
-Lighting is on for 13hrs and off for 11hrs.
-The water pump is set on for 1 minute every five minutes.
+Lighting default is 13hrs ON in a 24hr cycle.
+The water pump is ON for 1 minute every five minutes.
 
 ###There are three different buttons.
  - Button 1: Turns on/off the system.
- - Button 2: Changes time that motor is on. 3 different times: 30 secs, 60 secs, or 90 secs on in a 5 minute cycle.
- - Button 3: Changes time that LED is on. 6 different times: 11hrs, 12hrs, 13hrs, 14hrs, 15hrs on in a 24hr cycle.
+ - Button 2: Changes time that motor is on. 3 different times: 30 secs, 60 secs, or 90 secs ON, in a 5 minute cycle.
+ - Button 3: Changes time that LED is on. 6 different times: 11hrs, 12hrs, 13hrs, 14hrs, 15hrs ON, in a 24hr cycle.
 
 ###Future Improvements:
-- To add a temperature and humidity sensor for better monitoring √
-- To add other physical buttons capable of changing the motor and lighting times. √
+- To add a temperature and humidity sensor for better monitoring
 - To create software over a network for remote access to the system changing motor timing and light timing
-  as well as send information on humdity and temperature.
+  as well as send information on humidity and temperature.
+
+##Hardware System
+
 
 ##The Physical System
 The electrical system is adaptable to many different situations and types of hydroponic/aeroponic systems.
-For my garden I decided to separate the water from the actual plants. 
+For my garden I decided to have two separate containers, one acting as a water reservoir and the other to hold the plants.
+![](https://goo.gl/photos/b1Wcvxxpotb9dmDE7)
 
-##Hardware System
+I used a crude irrigation system.
+![](https://goo.gl/photos/TLU2CUjQExdwyo4N7)
+![](https://photos.google.com/photo/AF1QipMigOyWWislw0tWKQ-jg0-IY17zrci20rULkn1c)
+ 
+
+
