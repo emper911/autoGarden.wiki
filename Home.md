@@ -16,17 +16,18 @@ The water pump is ON for 1 minute every five minutes.
   as well as send information on humidity and temperature.
 
 ##Hardware System
-![](http://github.com/emper911/autoGarden/TheCircuit.png)
+![](https://github.com/emper911/autoGarden/blob/master/TheCircuit.png)
 
 ##The Physical System
 The electrical system is adaptable to many different situations and types of hydroponic/aeroponic systems.
 For my garden I decided to have two separate containers, one acting as a water reservoir and the other to hold the plants.
-![](http://imgur.com/zbZpQvW)
+![](https://github.com/emper911/autoGarden/blob/master/theSystem.jpg)
 
 I used a crude irrigation system.
-![](http://imgur.com/JfTiCEV)
-![](http://imgur.com/Ea1yjX9)
-![](http://imgur.com/tcgVAOs)
+![](https://github.com/emper911/autoGarden/blob/master/water.jpg)
+![](https://github.com/emper911/autoGarden/blob/master/waterNotSpraying.jpg)
+![](https://github.com/emper911/autoGarden/blob/master/waterSpraying.jpg)
+
  
 
 
