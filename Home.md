@@ -1,7 +1,7 @@
 # autoGarden
 
 ## The Program
-This program is used as a timer mechanism for a and hydroponic/aeroponic system controlling lighting and irrigation.
+This program is used as a timing mechanism for a and hydroponic/aeroponic system controlling lighting and irrigation.
 Lighting default is 13hrs ON in a 24hr cycle.
 The water pump is ON for 1 minute every five minutes.
 
